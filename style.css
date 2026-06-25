@@ -1,0 +1,247 @@
+.attribution {
+    font-size: 0.6875rem;
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    background:radial-gradient(circle at top,
+            hsl(214,47%,23%),
+            hsl(237,48%,15%));
+    font-family:"Barlow Semi Condensed",sans-serif;
+}
+
+
+.header{
+    width:700px;
+    margin-top:40px;
+    padding:18px 25px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    border:3px solid hsl(217,16%,45%);
+    border-radius:15px;
+}
+
+.score{
+    width:150px;
+    background:white;
+    border-radius:10px;
+    padding:15px;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.scoretext{
+    color:hsl(229,64%,46%);
+    font-size:16px;
+    letter-spacing:2px;
+}
+
+.scorenumber{
+    font-size:64px;
+    color:hsl(229,25%,31%);
+}
+
+
+.game{
+    position:relative;
+
+    width:420px;
+    height:370px;
+
+    margin-top:80px;
+    margin-bottom: 50px;
+
+    background:url("./images/bg-triangle.svg") no-repeat center;
+    background-size:260px;
+}
+
+
+
+.card{
+    width:170px;
+    height:170px;
+
+    background:white;
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    cursor:pointer;
+    transition:.25s;
+}
+
+.card:hover{
+    transform:scale(1.08);
+}
+
+.card img{
+    width:70px;
+}
+
+
+
+.paper{
+    position:absolute;
+    left:0;
+    top:0;
+}
+
+.paper .card{
+    border:20px solid hsl(230,89%,62%);
+    box-shadow:
+        inset 0 7px rgba(0,0,0,.15),
+        0 8px hsl(230,64%,46%);
+}
+
+
+
+.rock{
+    position:absolute;
+    right:0;
+    top:0;
+}
+
+.rock .card{
+    border:20px solid hsl(349,71%,52%);
+    box-shadow:
+        inset 0 7px rgba(0,0,0,.15),
+        0 8px hsl(349,70%,40%);
+}
+
+
+.scissors{
+    position:absolute;
+    left:50%;
+    bottom:0;
+
+    transform:translateX(-50%);
+}
+
+.scissors .card{
+    border:20px solid hsl(39,89%,49%);
+    box-shadow:
+        inset 0 7px rgba(0,0,0,.15),
+        0 8px hsl(39,89%,35%);
+}
+
+
+
+.result{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    
+}
+
+
+.rescard{
+    width:170px;
+    height:170px;
+
+    background:white;
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    cursor:pointer;
+    transition:.25s;
+}
+
+
+.rescard img{
+    width:70px;
+}
+
+
+
+
+.respaper .rescard{
+    border:20px solid hsl(230,89%,62%);
+    box-shadow:
+        inset 0 7px rgba(0,0,0,.15),
+        0 8px hsl(230,64%,46%);
+}
+
+
+.resrock .rescard{
+    border:20px solid hsl(349,71%,52%);
+    box-shadow:
+        inset 0 7px rgba(0,0,0,.15),
+        0 8px hsl(349,70%,40%);
+}
+
+.resscissors .rescard{
+    border:20px solid hsl(39,89%,49%);
+    box-shadow:
+        inset 0 7px rgba(0,0,0,.15),
+        0 8px hsl(39,89%,35%);
+}
+
+.user{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    font-size: 20px;
+    color: white;
+    align-items: center;
+}
+
+.house{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    font-size: 20px;
+    color: white;
+    align-items: center;
+}
+
+.result-text{
+    display: flex;
+    flex-direction: column;
+    color: white;
+    align-items: center;
+    gap: 20px;
+}
+.result-text p{
+    font-size: 30px;
+    font-weight: bolder;
+}
+
+.result-text button{
+    padding: 5px 20px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+
+.hide{
+    display: none;
+}

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Frontend Mentor | Rock, Paper, Scissors</title>
+
+    <!-- Score Rules You Picked The House Picked You Win You Lose Play Again -->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="header">
+      <img src="./images/logo.svg" />
+      <div class="score">
+        <p class="scoretext">Score</p>
+        <p class="scorenumber">0</p>
+      </div>
+    </div>
+
+    <div class="game">
+      <div class="paper">
+        <div class="card" data-choice="paper">
+          <img src="./images/icon-paper.svg" />
+        </div>
+      </div>
+
+      <div class="rock">
+        <div class="card" data-choice="rock">
+          <img src="./images/icon-rock.svg" />
+        </div>
+      </div>
+
+      <div class="scissors">
+        <div class="card" data-choice="scissors">
+          <img src="./images/icon-scissors.svg" />
+        </div>
+      </div>
+    </div>
+
+    <div class="result hide">
+      <div class="user resrock">
+        <p>YOU PICKED</p>
+        <div class="rescard">
+          <img src="./images/icon-rock.svg" />
+        </div>
+      </div>
+      <div class="result-text">
+        <p>TEXT</p>
+        <button>Play Again</button>
+      </div>
+      <div class="house respaper">
+        <p>THE HOUSE PICKED</p>
+        <div class="rescard">
+          <img src="./images/icon-rock.svg" />
+        </div>
+      </div>
+    </div>
+
+    <footer class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by <a href="https://github.com/AbhayKantSingh">Abhay</a>.
+    </footer>
+  </body>
+  <script src="./app.js"></script>
+</html>
